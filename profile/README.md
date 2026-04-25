@@ -75,3 +75,18 @@ We're actively engaging with:
 *Built with intent in Huntersville, NC.*
 
 </div>
+
+
+---
+
+## Public repositories
+
+Open references, specs, and SDKs maintained by the QuantumSwarms org. Proprietary source lives in private repos.
+
+- [`epochcore-docs`](https://github.com/QuantumSwarms/epochcore-docs) — public architecture & platform documentation (mkdocs-material).
+- [`epochcore-dkap-spec`](https://github.com/QuantumSwarms/epochcore-dkap-spec) — D-KaP (Decentralized Knowledge as Pixels) specification.
+- [`epochcore-sdk`](https://github.com/QuantumSwarms/epochcore-sdk) — public Python SDK / client stubs for the EpochCore platform.
+- [`watsonx-orchestrate-hydro`](https://github.com/QuantumSwarms/watsonx-orchestrate-hydro) — Hydro reference agent for IBM watsonx Orchestrate.
+- [`quantum-watermark-sbom`](https://github.com/QuantumSwarms/quantum-watermark-sbom) — quantum-anchored watermark + CycloneDX/SPDX SBOM integrity scheme.
+
+> All public repos are Apache-2.0 licensed and designed as reference surfaces — never a substitute for the private monorepo that powers production.
